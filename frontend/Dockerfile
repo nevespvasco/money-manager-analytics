@@ -1,5 +1,5 @@
-# Use official Node.js 20 Alpine image
-FROM node:20-alpine
+# Use official Node.js 24 Alpine image
+FROM node:24-alpine
 
 # Set working directory
 WORKDIR /app
